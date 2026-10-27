@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+  <nombre>Mónaco a Mónaco</nombre>
+  <numero>1</numero>
+  <longitud unidad="km">9.4</longitud>
+  <fecha>2026-08-22</fecha>
+  <tiempo_ganador unidad="hh:mm:ss">00:10:57</tiempo_ganador>
+  <velocidad_media unidad="km/h">51.5</velocidad_media>
+  <desnivel unidad="m">59</desnivel>
+  <ciudad_salida>Mónaco</ciudad_salida>
+  <ciudad_llegada>Mónaco</ciudad_llegada>
+  <tipo_etapa tipo="contrarreloj-individual"/>
+  <referencias>
+    <referencia titulo="Mónaco: ciudad de salida y llegada">https://www.lavuelta.es/es/patrimonio/etapa-1/ciudad/monaco</referencia>
+    <referencia titulo="Gobierno del Principado de Mónaco; referencia del libro de ruta, p. 29">https://www.gouv.mc/</referencia>
+    <referencia titulo="Turismo de Mónaco; referencia del libro de ruta, p. 29">https://www.visitmonaco.com/</referencia>
+    <referencia titulo="Libro de ruta oficial, pp. 28-35">https://storage-aso.lequipe.fr/ASO/cycling_vue/libro-de-ruta-interactivo-lv26.pdf</referencia>
+    <referencia titulo="Clasificaciones oficiales tras la etapa 1">https://www.lavuelta.es/es/clasificaciones/etapa-1</referencia>
+    <referencia titulo="Resumen oficial y diferencia de nueve centésimas">https://www.lavuelta.es/es/noticias/2026/etapa-1/pogacar-da-el-primer-golpe-en-monaco-por-centesimas/51809</referencia>
+    <referencia titulo="GPX de los puntos del recorrido: Cronoescalada 197712">https://www.cronoescalada.com/tracks/view/197712</referencia>
+    <referencia titulo="Altitudes de los puntos: interpolación del perfil oficial, p. 32; distancias acumuladas del GPX">https://storage-aso.lequipe.fr/ASO/cycling_vue/libro-de-ruta-interactivo-lv26.pdf</referencia>
+  </referencias>
+  <galeria_fotografias>
+    <fotografia titulo="Casino de Montecarlo">../multimedia/monaco-casino.jpg</fotografia>
+    <fotografia titulo="Estadio Louis II">../multimedia/monaco-estadio.jpg</fotografia>
+  </galeria_fotografias>
+  <galeria_videos>
+    <video titulo="Resumen de la etapa 1">../multimedia/stage1highlights.mp4</video>
+  </galeria_videos>
+  <galeria_sonidos>
+    <sonido titulo="Audio del resumen de la etapa 1">../multimedia/audio-resumen-etapa1.m4a</sonido>
+  </galeria_sonidos>
+  <coordenadas_salida>
+    <longitud unidad="grados">7.427571</longitud>
+    <latitud unidad="grados">43.739237</latitud>
+    <altitud unidad="m">48</altitud>
+  </coordenadas_salida>
+  <coordenadas_llegada>
+    <longitud unidad="grados">7.4213</longitud>
+    <latitud unidad="grados">43.73514</latitud>
+    <altitud unidad="m">10</altitud>
+  </coordenadas_llegada>
+  <hitos>
+    <puertos/>
+    <sprints/>
+  </hitos>
+  <puntos_anonimos>
+    <punto_anonimo>
+      <longitud unidad="grados">7.425718</longitud>
+      <latitud unidad="grados">43.740544</latitud>
+      <altitud unidad="m">54</altitud>
+      <distancia unidad="km">0.220</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.426867</longitud>
+      <latitud unidad="grados">43.741652</latitud>
+      <altitud unidad="m">58</altitud>
+      <distancia unidad="km">0.385</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.428316</longitud>
+      <latitud unidad="grados">43.743209</latitud>
+      <altitud unidad="m">61</altitud>
+      <distancia unidad="km">0.599</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.430105</longitud>
+      <latitud unidad="grados">43.745932</latitud>
+      <altitud unidad="m">59</altitud>
+      <distancia unidad="km">0.940</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.43229</longitud>
+      <latitud unidad="grados">43.74796</latitud>
+      <altitud unidad="m">59</altitud>
+      <distancia unidad="km">1.249</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.430105</longitud>
+      <latitud unidad="grados">43.745932</latitud>
+      <altitud unidad="m">60</altitud>
+      <distancia unidad="km">1.558</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4278311680026</longitud>
+      <latitud unidad="grados">43.742319548689</latitud>
+      <altitud unidad="m">61</altitud>
+      <distancia unidad="km">2.005</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.426824</longitud>
+      <latitud unidad="grados">43.740875</latitud>
+      <altitud unidad="m">48</altitud>
+      <distancia unidad="km">2.206</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.427754</longitud>
+      <latitud unidad="grados">43.740167</latitud>
+      <altitud unidad="m">41</altitud>
+      <distancia unidad="km">2.318</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.428812</longitud>
+      <latitud unidad="grados">43.741112</latitud>
+      <altitud unidad="m">33</altitud>
+      <distancia unidad="km">2.455</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.429744</longitud>
+      <latitud unidad="grados">43.740286</latitud>
+      <altitud unidad="m">27</altitud>
+      <distancia unidad="km">2.597</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4305113027779</longitud>
+      <latitud unidad="grados">43.742953054109</latitud>
+      <altitud unidad="m">16</altitud>
+      <distancia unidad="km">2.948</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4323781625703</longitud>
+      <latitud unidad="grados">43.746122956575</latitud>
+      <altitud unidad="m">15</altitud>
+      <distancia unidad="km">3.332</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4347922649425</longitud>
+      <latitud unidad="grados">43.747719537533</latitud>
+      <altitud unidad="m">15</altitud>
+      <distancia unidad="km">3.596</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4330280279955</longitud>
+      <latitud unidad="grados">43.746473776606</latitud>
+      <altitud unidad="m">14</altitud>
+      <distancia unidad="km">3.801</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4304978698181</longitud>
+      <latitud unidad="grados">43.741665639345</latitud>
+      <altitud unidad="m">14</altitud>
+      <distancia unidad="km">4.383</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.426844</longitud>
+      <latitud unidad="grados">43.737419</latitud>
+      <altitud unidad="m">11</altitud>
+      <distancia unidad="km">4.990</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.423117</longitud>
+      <latitud unidad="grados">43.736987</latitud>
+      <altitud unidad="m">9</altitud>
+      <distancia unidad="km">5.293</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.421912</longitud>
+      <latitud unidad="grados">43.736364</latitud>
+      <altitud unidad="m">8</altitud>
+      <distancia unidad="km">5.427</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.422312</longitud>
+      <latitud unidad="grados">43.734697</latitud>
+      <altitud unidad="m">9</altitud>
+      <distancia unidad="km">5.626</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.422864</longitud>
+      <latitud unidad="grados">43.733092</latitud>
+      <altitud unidad="m">9</altitud>
+      <distancia unidad="km">5.817</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4180561629203</longitud>
+      <latitud unidad="grados">43.730848412022</latitud>
+      <altitud unidad="m">11</altitud>
+      <distancia unidad="km">6.600</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4185754543868</longitud>
+      <latitud unidad="grados">43.729026359253</latitud>
+      <altitud unidad="m">7</altitud>
+      <distancia unidad="km">6.950</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.4211709761505</longitud>
+      <latitud unidad="grados">43.728651313363</latitud>
+      <altitud unidad="m">7</altitud>
+      <distancia unidad="km">7.204</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.421212</longitud>
+      <latitud unidad="grados">43.726908</latitud>
+      <altitud unidad="m">8</altitud>
+      <distancia unidad="km">7.480</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.415781</longitud>
+      <latitud unidad="grados">43.726418</latitud>
+      <altitud unidad="m">11</altitud>
+      <distancia unidad="km">8.034</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.414064</longitud>
+      <latitud unidad="grados">43.727307</latitud>
+      <altitud unidad="m">12</altitud>
+      <distancia unidad="km">8.212</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.415354</longitud>
+      <latitud unidad="grados">43.728716</latitud>
+      <altitud unidad="m">13</altitud>
+      <distancia unidad="km">8.421</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.416814</longitud>
+      <latitud unidad="grados">43.729824</latitud>
+      <altitud unidad="m">14</altitud>
+      <distancia unidad="km">8.599</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.42171</longitud>
+      <latitud unidad="grados">43.733558</latitud>
+      <altitud unidad="m">12</altitud>
+      <distancia unidad="km">9.293</distancia>
+    </punto_anonimo>
+  </puntos_anonimos>
+  <clasificacion_etapa>
+    <primero>
+      <nombre>Tadej Pogačar</nombre>
+    </primero>
+    <segundo>
+      <nombre>Ethan Hayter</nombre>
+      <diferencia_tiempo unidad="s">0.09</diferencia_tiempo>
+    </segundo>
+    <tercero>
+      <nombre>Joshua Tarling</nombre>
+      <diferencia_tiempo unidad="s">4</diferencia_tiempo>
+    </tercero>
+  </clasificacion_etapa>
+  <clasificacion_general>
+    <primero>
+      <nombre>Tadej Pogačar</nombre>
+    </primero>
+    <segundo>
+      <nombre>Ethan Hayter</nombre>
+      <diferencia_tiempo unidad="s">0</diferencia_tiempo>
+    </segundo>
+    <tercero>
+      <nombre>Joshua Tarling</nombre>
+      <diferencia_tiempo unidad="s">4</diferencia_tiempo>
+    </tercero>
+  </clasificacion_general>
+  <clasificacion_equipos>
+    <primero>
+      <nombre>UAE Team Emirates XRG</nombre>
+    </primero>
+    <segundo>
+      <nombre>Team Visma | Lease a Bike</nombre>
+      <diferencia_tiempo unidad="s">3</diferencia_tiempo>
+    </segundo>
+    <tercero>
+      <nombre>Decathlon CMA CGM Team</nombre>
+      <diferencia_tiempo unidad="s">7</diferencia_tiempo>
+    </tercero>
+  </clasificacion_equipos>
+</etapa>

@@ -1,0 +1,53 @@
+<!ELEMENT etapa (nombre, numero, longitud, fecha, tiempo_ganador, velocidad_media, desnivel, ciudad_salida, ciudad_llegada, tipo_etapa, referencias, galeria_fotografias, galeria_videos, galeria_sonidos, coordenadas_salida, coordenadas_llegada, hitos, puntos_anonimos, clasificacion_etapa, clasificacion_general, clasificacion_equipos)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad (km|grados) #REQUIRED>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempo_ganador (#PCDATA)>
+<!ATTLIST tiempo_ganador unidad CDATA #FIXED "hh:mm:ss">
+<!ELEMENT velocidad_media (#PCDATA)>
+<!ATTLIST velocidad_media unidad CDATA #FIXED "km/h">
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #FIXED "m">
+<!ELEMENT ciudad_salida (#PCDATA)>
+<!ELEMENT ciudad_llegada (#PCDATA)>
+<!ELEMENT tipo_etapa EMPTY>
+<!ATTLIST tipo_etapa tipo (llana|montaña|contrarreloj-individual|contrarreloj-por-equipos|media-montaña) #REQUIRED>
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+<!ATTLIST referencia titulo CDATA #REQUIRED>
+<!ELEMENT galeria_fotografias (fotografia, (fotografia, (fotografia, (fotografia, fotografia?)?)?)?)>
+<!ELEMENT fotografia (#PCDATA)>
+<!ATTLIST fotografia titulo CDATA #REQUIRED>
+<!ELEMENT galeria_videos (video, (video, video?)?)>
+<!ELEMENT video (#PCDATA)>
+<!ATTLIST video titulo CDATA #REQUIRED>
+<!ELEMENT galeria_sonidos (sonido, (sonido, sonido?)?)>
+<!ELEMENT sonido (#PCDATA)>
+<!ATTLIST sonido titulo CDATA #REQUIRED>
+<!ELEMENT coordenadas_salida (longitud, latitud, altitud)>
+<!ELEMENT coordenadas_llegada (longitud, latitud, altitud)>
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #FIXED "grados">
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #FIXED "m">
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #FIXED "km">
+<!ELEMENT hitos (puertos, sprints)>
+<!ELEMENT puertos (puerto*)>
+<!ELEMENT puerto (nombre, longitud, latitud, altitud, distancia)>
+<!ATTLIST puerto categoria (primera|segunda|tercera|especial|bonificado) #REQUIRED>
+<!ELEMENT sprints (sprint*)>
+<!ELEMENT sprint (nombre, longitud, latitud, altitud, distancia)>
+<!ATTLIST sprint tipo (intermedio|bonificado) #REQUIRED>
+<!ELEMENT puntos_anonimos (punto_anonimo+)>
+<!ELEMENT punto_anonimo (nombre?, longitud, latitud, altitud, distancia)>
+<!ELEMENT clasificacion_etapa (primero, segundo, tercero)>
+<!ELEMENT clasificacion_general (primero, segundo, tercero)>
+<!ELEMENT clasificacion_equipos (primero, segundo, tercero)>
+<!ELEMENT primero (nombre)>
+<!ELEMENT segundo (nombre, diferencia_tiempo)>
+<!ELEMENT tercero (nombre, diferencia_tiempo)>
+<!ELEMENT diferencia_tiempo (#PCDATA)>
+<!ATTLIST diferencia_tiempo unidad CDATA #FIXED "s">

@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<v:etapa xmlns:v="http://www.uniovi.es" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+  <v:nombre>Mónaco a Mónaco</v:nombre>
+  <v:numero>1</v:numero>
+  <v:longitud unidad="km">9.4</v:longitud>
+  <v:fecha>2026-08-22</v:fecha>
+  <v:tiempo_ganador unidad="ISO8601">PT0H10M57S</v:tiempo_ganador>
+  <v:velocidad_media unidad="km/h">51.5</v:velocidad_media>
+  <v:desnivel unidad="m">59</v:desnivel>
+  <v:ciudad_salida>Mónaco</v:ciudad_salida>
+  <v:ciudad_llegada>Mónaco</v:ciudad_llegada>
+  <v:tipo_etapa tipo="contrarreloj-individual"/>
+  <v:referencias>
+    <v:referencia titulo="Mónaco: ciudad de salida y llegada">https://www.lavuelta.es/es/patrimonio/etapa-1/ciudad/monaco</v:referencia>
+    <v:referencia titulo="Gobierno del Principado de Mónaco; referencia del libro de ruta, p. 29">https://www.gouv.mc/</v:referencia>
+    <v:referencia titulo="Turismo de Mónaco; referencia del libro de ruta, p. 29">https://www.visitmonaco.com/</v:referencia>
+    <v:referencia titulo="Libro de ruta oficial, pp. 28-35">https://storage-aso.lequipe.fr/ASO/cycling_vue/libro-de-ruta-interactivo-lv26.pdf</v:referencia>
+    <v:referencia titulo="Clasificaciones oficiales tras la etapa 1">https://www.lavuelta.es/es/clasificaciones/etapa-1</v:referencia>
+    <v:referencia titulo="Resumen oficial y diferencia de nueve centésimas">https://www.lavuelta.es/es/noticias/2026/etapa-1/pogacar-da-el-primer-golpe-en-monaco-por-centesimas/51809</v:referencia>
+    <v:referencia titulo="GPX de los puntos del recorrido: Cronoescalada 197712">https://www.cronoescalada.com/tracks/view/197712</v:referencia>
+    <v:referencia titulo="Altitudes de los puntos: interpolación del perfil oficial, p. 32; distancias acumuladas del GPX">https://storage-aso.lequipe.fr/ASO/cycling_vue/libro-de-ruta-interactivo-lv26.pdf</v:referencia>
+  </v:referencias>
+  <v:galeria_fotografias>
+    <v:fotografia titulo="Casino de Montecarlo">../multimedia/monaco-casino.jpg</v:fotografia>
+    <v:fotografia titulo="Estadio Louis II">../multimedia/monaco-estadio.jpg</v:fotografia>
+  </v:galeria_fotografias>
+  <v:galeria_videos>
+    <v:video titulo="Resumen de la etapa 1">../multimedia/stage1highlights.mp4</v:video>
+  </v:galeria_videos>
+  <v:galeria_sonidos>
+    <v:sonido titulo="Audio del resumen de la etapa 1">../multimedia/audio-resumen-etapa1.m4a</v:sonido>
+  </v:galeria_sonidos>
+  <v:coordenadas_salida>
+    <v:longitud unidad="grados">7.427571</v:longitud>
+    <v:latitud unidad="grados">43.739237</v:latitud>
+    <v:altitud unidad="m">48</v:altitud>
+  </v:coordenadas_salida>
+  <v:coordenadas_llegada>
+    <v:longitud unidad="grados">7.4213</v:longitud>
+    <v:latitud unidad="grados">43.73514</v:latitud>
+    <v:altitud unidad="m">10</v:altitud>
+  </v:coordenadas_llegada>
+  <v:hitos>
+    <v:puertos/>
+    <v:sprints/>
+  </v:hitos>
+  <v:puntos_anonimos>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.425718</v:longitud>
+      <v:latitud unidad="grados">43.740544</v:latitud>
+      <v:altitud unidad="m">54</v:altitud>
+      <v:distancia unidad="km">0.220</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.426867</v:longitud>
+      <v:latitud unidad="grados">43.741652</v:latitud>
+      <v:altitud unidad="m">58</v:altitud>
+      <v:distancia unidad="km">0.385</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.428316</v:longitud>
+      <v:latitud unidad="grados">43.743209</v:latitud>
+      <v:altitud unidad="m">61</v:altitud>
+      <v:distancia unidad="km">0.599</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.430105</v:longitud>
+      <v:latitud unidad="grados">43.745932</v:latitud>
+      <v:altitud unidad="m">59</v:altitud>
+      <v:distancia unidad="km">0.940</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.43229</v:longitud>
+      <v:latitud unidad="grados">43.74796</v:latitud>
+      <v:altitud unidad="m">59</v:altitud>
+      <v:distancia unidad="km">1.249</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.430105</v:longitud>
+      <v:latitud unidad="grados">43.745932</v:latitud>
+      <v:altitud unidad="m">60</v:altitud>
+      <v:distancia unidad="km">1.558</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4278311680026</v:longitud>
+      <v:latitud unidad="grados">43.742319548689</v:latitud>
+      <v:altitud unidad="m">61</v:altitud>
+      <v:distancia unidad="km">2.005</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.426824</v:longitud>
+      <v:latitud unidad="grados">43.740875</v:latitud>
+      <v:altitud unidad="m">48</v:altitud>
+      <v:distancia unidad="km">2.206</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.427754</v:longitud>
+      <v:latitud unidad="grados">43.740167</v:latitud>
+      <v:altitud unidad="m">41</v:altitud>
+      <v:distancia unidad="km">2.318</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.428812</v:longitud>
+      <v:latitud unidad="grados">43.741112</v:latitud>
+      <v:altitud unidad="m">33</v:altitud>
+      <v:distancia unidad="km">2.455</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.429744</v:longitud>
+      <v:latitud unidad="grados">43.740286</v:latitud>
+      <v:altitud unidad="m">27</v:altitud>
+      <v:distancia unidad="km">2.597</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4305113027779</v:longitud>
+      <v:latitud unidad="grados">43.742953054109</v:latitud>
+      <v:altitud unidad="m">16</v:altitud>
+      <v:distancia unidad="km">2.948</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4323781625703</v:longitud>
+      <v:latitud unidad="grados">43.746122956575</v:latitud>
+      <v:altitud unidad="m">15</v:altitud>
+      <v:distancia unidad="km">3.332</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4347922649425</v:longitud>
+      <v:latitud unidad="grados">43.747719537533</v:latitud>
+      <v:altitud unidad="m">15</v:altitud>
+      <v:distancia unidad="km">3.596</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4330280279955</v:longitud>
+      <v:latitud unidad="grados">43.746473776606</v:latitud>
+      <v:altitud unidad="m">14</v:altitud>
+      <v:distancia unidad="km">3.801</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4304978698181</v:longitud>
+      <v:latitud unidad="grados">43.741665639345</v:latitud>
+      <v:altitud unidad="m">14</v:altitud>
+      <v:distancia unidad="km">4.383</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.426844</v:longitud>
+      <v:latitud unidad="grados">43.737419</v:latitud>
+      <v:altitud unidad="m">11</v:altitud>
+      <v:distancia unidad="km">4.990</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.423117</v:longitud>
+      <v:latitud unidad="grados">43.736987</v:latitud>
+      <v:altitud unidad="m">9</v:altitud>
+      <v:distancia unidad="km">5.293</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.421912</v:longitud>
+      <v:latitud unidad="grados">43.736364</v:latitud>
+      <v:altitud unidad="m">8</v:altitud>
+      <v:distancia unidad="km">5.427</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.422312</v:longitud>
+      <v:latitud unidad="grados">43.734697</v:latitud>
+      <v:altitud unidad="m">9</v:altitud>
+      <v:distancia unidad="km">5.626</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.422864</v:longitud>
+      <v:latitud unidad="grados">43.733092</v:latitud>
+      <v:altitud unidad="m">9</v:altitud>
+      <v:distancia unidad="km">5.817</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4180561629203</v:longitud>
+      <v:latitud unidad="grados">43.730848412022</v:latitud>
+      <v:altitud unidad="m">11</v:altitud>
+      <v:distancia unidad="km">6.600</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4185754543868</v:longitud>
+      <v:latitud unidad="grados">43.729026359253</v:latitud>
+      <v:altitud unidad="m">7</v:altitud>
+      <v:distancia unidad="km">6.950</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.4211709761505</v:longitud>
+      <v:latitud unidad="grados">43.728651313363</v:latitud>
+      <v:altitud unidad="m">7</v:altitud>
+      <v:distancia unidad="km">7.204</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.421212</v:longitud>
+      <v:latitud unidad="grados">43.726908</v:latitud>
+      <v:altitud unidad="m">8</v:altitud>
+      <v:distancia unidad="km">7.480</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.415781</v:longitud>
+      <v:latitud unidad="grados">43.726418</v:latitud>
+      <v:altitud unidad="m">11</v:altitud>
+      <v:distancia unidad="km">8.034</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.414064</v:longitud>
+      <v:latitud unidad="grados">43.727307</v:latitud>
+      <v:altitud unidad="m">12</v:altitud>
+      <v:distancia unidad="km">8.212</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.415354</v:longitud>
+      <v:latitud unidad="grados">43.728716</v:latitud>
+      <v:altitud unidad="m">13</v:altitud>
+      <v:distancia unidad="km">8.421</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.416814</v:longitud>
+      <v:latitud unidad="grados">43.729824</v:latitud>
+      <v:altitud unidad="m">14</v:altitud>
+      <v:distancia unidad="km">8.599</v:distancia>
+    </v:punto_anonimo>
+    <v:punto_anonimo>
+      <v:longitud unidad="grados">7.42171</v:longitud>
+      <v:latitud unidad="grados">43.733558</v:latitud>
+      <v:altitud unidad="m">12</v:altitud>
+      <v:distancia unidad="km">9.293</v:distancia>
+    </v:punto_anonimo>
+  </v:puntos_anonimos>
+  <v:clasificacion_etapa>
+    <v:primero>
+      <v:nombre>Tadej Pogačar</v:nombre>
+    </v:primero>
+    <v:segundo>
+      <v:nombre>Ethan Hayter</v:nombre>
+      <v:diferencia_tiempo unidad="s">0.09</v:diferencia_tiempo>
+    </v:segundo>
+    <v:tercero>
+      <v:nombre>Joshua Tarling</v:nombre>
+      <v:diferencia_tiempo unidad="s">4</v:diferencia_tiempo>
+    </v:tercero>
+  </v:clasificacion_etapa>
+  <v:clasificacion_general>
+    <v:primero>
+      <v:nombre>Tadej Pogačar</v:nombre>
+    </v:primero>
+    <v:segundo>
+      <v:nombre>Ethan Hayter</v:nombre>
+      <v:diferencia_tiempo unidad="s">0</v:diferencia_tiempo>
+    </v:segundo>
+    <v:tercero>
+      <v:nombre>Joshua Tarling</v:nombre>
+      <v:diferencia_tiempo unidad="s">4</v:diferencia_tiempo>
+    </v:tercero>
+  </v:clasificacion_general>
+  <v:clasificacion_equipos>
+    <v:primero>
+      <v:nombre>UAE Team Emirates XRG</v:nombre>
+    </v:primero>
+    <v:segundo>
+      <v:nombre>Team Visma | Lease a Bike</v:nombre>
+      <v:diferencia_tiempo unidad="s">3</v:diferencia_tiempo>
+    </v:segundo>
+    <v:tercero>
+      <v:nombre>Decathlon CMA CGM Team</v:nombre>
+      <v:diferencia_tiempo unidad="s">7</v:diferencia_tiempo>
+    </v:tercero>
+  </v:clasificacion_equipos>
+</v:etapa>

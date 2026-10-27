@@ -1,0 +1,467 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Salida: Mónaco</name>
+      <description>Salida</description>
+      <Point>
+        <coordinates>7.427571,43.739237,48</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.425718,43.740544,54</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.426867,43.741652,58</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.428316,43.743209,61</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.430105,43.745932,59</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.43229,43.74796,59</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.430105,43.745932,60</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4278311680026,43.742319548689,61</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.426824,43.740875,48</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.427754,43.740167,41</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.428812,43.741112,33</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.429744,43.740286,27</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4305113027779,43.742953054109,16</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4323781625703,43.746122956575,15</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4347922649425,43.747719537533,15</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4330280279955,43.746473776606,14</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4304978698181,43.741665639345,14</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.426844,43.737419,11</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.423117,43.736987,9</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.421912,43.736364,8</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.422312,43.734697,9</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.422864,43.733092,9</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4180561629203,43.730848412022,11</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4185754543868,43.729026359253,7</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.4211709761505,43.728651313363,7</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.421212,43.726908,8</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.415781,43.726418,11</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.414064,43.727307,12</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.415354,43.728716,13</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.416814,43.729824,14</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name />
+      <description>Punto anónimo</description>
+      <Point>
+        <coordinates>7.42171,43.733558,12</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Mónaco</name>
+      <description>Meta</description>
+      <Point>
+        <coordinates>7.4213,43.73514,10</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+    </Placemark>
+    <name>Mónaco a Mónaco</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>7.427571,43.739237,48
+7.425718,43.740544,54
+7.426867,43.741652,58
+7.428316,43.743209,61
+7.430105,43.745932,59
+7.43229,43.74796,59
+7.430105,43.745932,60
+7.4278311680026,43.742319548689,61
+7.426824,43.740875,48
+7.427754,43.740167,41
+7.428812,43.741112,33
+7.429744,43.740286,27
+7.4305113027779,43.742953054109,16
+7.4323781625703,43.746122956575,15
+7.4347922649425,43.747719537533,15
+7.4330280279955,43.746473776606,14
+7.4304978698181,43.741665639345,14
+7.426844,43.737419,11
+7.423117,43.736987,9
+7.421912,43.736364,8
+7.422312,43.734697,9
+7.422864,43.733092,9
+7.4180561629203,43.730848412022,11
+7.4185754543868,43.729026359253,7
+7.4211709761505,43.728651313363,7
+7.421212,43.726908,8
+7.415781,43.726418,11
+7.414064,43.727307,12
+7.415354,43.728716,13
+7.416814,43.729824,14
+7.42171,43.733558,12
+7.4213,43.73514,10</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>#ff0000ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>
