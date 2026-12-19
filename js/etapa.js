@@ -153,7 +153,7 @@ class Etapa {
         $("<h3 />").text("Altimetría").appendTo(seccion);
 
         $("<img />").attr({
-            src: "xml/altimetria.svg",
+            src: "XML/altimetria.svg",
             alt: "Perfil de altimetría de la etapa"
         }).appendTo(seccion);
 
@@ -168,7 +168,7 @@ class Etapa {
 
 class CargadorKML {
     constructor() {
-        this.ruta_kml = "xml/etapa.kml";
+        this.ruta_kml = "XML/etapa.kml";
         this.xml = null;
         this.puntos_kml = [];
         this.salida = null;
