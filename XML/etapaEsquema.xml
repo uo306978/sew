@@ -143,10 +143,11 @@
       <v:distancia unidad="km">5.034</v:distancia>
     </v:punto_anonimo>
     <v:punto_anonimo>
+      <v:nombre>Punto intermedio</v:nombre>
       <v:longitud unidad="grados">7.42185</v:longitud>
       <v:latitud unidad="grados">43.73614</v:latitud>
-      <v:altitud unidad="m">4</v:altitud>
-      <v:distancia unidad="km">5.632</v:distancia>
+      <v:altitud unidad="m">8</v:altitud>
+      <v:distancia unidad="km">5.6</v:distancia>
     </v:punto_anonimo>
     <v:punto_anonimo>
       <v:longitud unidad="grados">7.42311</v:longitud>

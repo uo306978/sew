@@ -10,9 +10,10 @@
   <desnivel unidad="m">59</desnivel>
   <ciudad_salida>Mónaco</ciudad_salida>
   <ciudad_llegada>Mónaco</ciudad_llegada>
-  <tipo_etapa tipo="contrarreloj-individual"/>
+  <tipo_etapa tipo="contrarreloj-individual" />
   <referencias>
-    <referencia titulo="Mónaco: ciudad de salida y llegada">https://www.lavuelta.es/es/patrimonio/etapa-1/ciudad/monaco</referencia>
+    <referencia titulo="Mónaco: ciudad de salida y llegada">
+      https://www.lavuelta.es/es/patrimonio/etapa-1/ciudad/monaco</referencia>
     <referencia titulo="Gobierno del Principado de Mónaco">https://www.gouv.mc/</referencia>
     <referencia titulo="Turismo de Mónaco">https://www.visitmonaco.com/</referencia>
   </referencias>
@@ -37,8 +38,8 @@
     <altitud unidad="m">10</altitud>
   </coordenadas_llegada>
   <hitos>
-    <puertos/>
-    <sprints/>
+    <puertos />
+    <sprints />
   </hitos>
   <puntos_anonimos>
     <punto_anonimo>
@@ -144,10 +145,11 @@
       <distancia unidad="km">5.034</distancia>
     </punto_anonimo>
     <punto_anonimo>
+      <nombre>Punto intermedio</nombre>
       <longitud unidad="grados">7.42185</longitud>
       <latitud unidad="grados">43.73614</latitud>
-      <altitud unidad="m">4</altitud>
-      <distancia unidad="km">5.632</distancia>
+      <altitud unidad="m">8</altitud>
+      <distancia unidad="km">5.6</distancia>
     </punto_anonimo>
     <punto_anonimo>
       <longitud unidad="grados">7.42311</longitud>
@@ -221,7 +223,7 @@
       <altitud unidad="m">28.23</altitud>
       <distancia unidad="km">9.062</distancia>
     </punto_anonimo>
-</puntos_anonimos>
+  </puntos_anonimos>
   <clasificacion_etapa>
     <primero>
       <nombre>Tadej Pogačar</nombre>

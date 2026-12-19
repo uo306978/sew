@@ -11,9 +11,11 @@
   <text x="35" y="184.0" style="font-family:Verdana;font-size:12px;">60 m</text>
   <line x1="100" y1="100.0" x2="1100" y2="100.0" style="stroke:#dddddd;stroke-width:1" />
   <text x="35" y="104.0" style="font-family:Verdana;font-size:12px;">80 m</text>
-  <polyline points="100,420 100.0,228.0 130.4,156.0 193.4,132.0 207.1,104.0 232.9,108.0 242.7,164.0 258.1,104.0 273.4,124.0 299.4,172.0 351.9,152.0 372.2,240.0 386.4,268.0 399.9,292.0 478.7,352.0 504.4,336.0 532.1,364.0 616.8,344.0 635.5,344.0 699.1,404.0 739.7,416.0 756.0,353.6 790.0,381.9 826.6,392.0 880.1,384.0 903.2,392.0 946.8,348.0 963.3,332.0 987.9,364.0 1010.0,380.0 1024.7,400.0 1064.0,307.1 1100.0,380.0 1100,420 100,420" style="fill:#efc7c7;stroke:#bd2026;stroke-width:3" />
+  <polyline points="100,420 100.0,228.0 130.4,156.0 193.4,132.0 207.1,104.0 232.9,108.0 242.7,164.0 258.1,104.0 273.4,124.0 299.4,172.0 351.9,152.0 372.2,240.0 386.4,268.0 399.9,292.0 478.7,352.0 504.4,336.0 532.1,364.0 616.8,344.0 635.5,344.0 695.7,388.0 739.7,416.0 756.0,353.6 790.0,381.9 826.6,392.0 880.1,384.0 903.2,392.0 946.8,348.0 963.3,332.0 987.9,364.0 1010.0,380.0 1024.7,400.0 1064.0,307.1 1100.0,380.0 1100,420 100,420" style="fill:#efc7c7;stroke:#bd2026;stroke-width:3" />
   <line x1="100.0" y1="228.0" x2="100.0" y2="420" style="stroke:#bd2026;stroke-width:1" />
   <text x="100.0" y="455" style="font-family:Verdana;font-size:12px;writing-mode: tb; glyph-orientation-vertical: 0;">Salida: Mónaco (48 m)</text>
+  <line x1="695.7446808510638" y1="388.0" x2="695.7446808510638" y2="420" style="stroke:#bd2026;stroke-width:1" />
+  <text x="695.7446808510638" y="455" style="font-family:Verdana;font-size:12px;writing-mode: tb; glyph-orientation-vertical: 0;">Punto intermedio (8 m)</text>
   <line x1="1100.0" y1="380.0" x2="1100.0" y2="420" style="stroke:#bd2026;stroke-width:1" />
   <text x="1100.0" y="455" style="font-family:Verdana;font-size:12px;writing-mode: tb; glyph-orientation-vertical: 0;">Meta: Mónaco (10 m)</text>
   <line x1="100" y1="100" x2="100" y2="420" style="stroke:black;stroke-width:2" />
