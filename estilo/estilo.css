@@ -61,19 +61,20 @@ header nav a[aria-current="page"] {
     font-weight: bold;
 }
 
-/*Especificidad: 003*/
-header + nav > ol {
+
+/*Especificidad: 012*/
+nav[aria-label="migas"] > ol {
     font-size: 0.8em;
     list-style-type: none;
 }
 
-/*Especificidad: 004*/
-header + nav > ol > li {
+/*Especificidad: 013*/
+nav[aria-label="migas"] > ol > li {
     display: inline;
 }
 
-/*Especificidad: 014*/
-header + nav > ol > li:last-child {
+/*Especificidad: 023*/
+nav[aria-label="migas"] > ol > li:last-child {
     font-weight: bold;
 }
 
@@ -99,3 +100,7 @@ table th, table td {
     padding: 0.5em;
 }
 
+/*Especificidad: 011*/
+input[type="search"] {
+    border: none;
+}
