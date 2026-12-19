@@ -1,11 +1,7 @@
-# xml2kml.py
-# -*- coding: utf-8 -*-
 import xml.etree.ElementTree as ET
 
 
 class Kml(object):
-    """Genera archivo KML con puntos y líneas"""
-
     def __init__(self):
         self.raiz = ET.Element('kml', xmlns="http://www.opengis.net/kml/2.2")
         self.doc = ET.SubElement(self.raiz, 'Document')
@@ -14,24 +10,25 @@ class Kml(object):
         pm = ET.SubElement(self.doc, 'Placemark')
         ET.SubElement(pm, 'name').text = nombre
         ET.SubElement(pm, 'description').text = descripcion
-        punto = ET.SubElement(pm, 'Point')
-        ET.SubElement(punto, 'coordinates').text = '{},{},{}'.format(long, lat, alt)
-        ET.SubElement(punto, 'altitudeMode').text = modoAltitud
         estilo = ET.SubElement(pm, 'Style')
-        ET.SubElement(ET.SubElement(estilo, 'IconStyle'), 'color').text = color
+        icono = ET.SubElement(estilo, 'IconStyle')
+        ET.SubElement(icono, 'color').text = color
+        punto = ET.SubElement(pm, 'Point')
+        ET.SubElement(punto, 'altitudeMode').text = modoAltitud
+        ET.SubElement(punto, 'coordinates').text = '{},{},{}'.format(long, lat, alt)
 
     def addLineString(self, nombre, extrude, tesela, listaCoordenadas, modoAltitud, color, ancho):
-        ET.SubElement(self.doc, 'name').text = nombre
         pm = ET.SubElement(self.doc, 'Placemark')
-        ls = ET.SubElement(pm, 'LineString')
-        ET.SubElement(ls, 'extrude').text = extrude
-        ET.SubElement(ls, 'tessellation').text = tesela
-        ET.SubElement(ls, 'coordinates').text = listaCoordenadas
-        ET.SubElement(ls, 'altitudeMode').text = modoAltitud
+        ET.SubElement(pm, 'name').text = nombre
         estilo = ET.SubElement(pm, 'Style')
         linea = ET.SubElement(estilo, 'LineStyle')
         ET.SubElement(linea, 'color').text = color
         ET.SubElement(linea, 'width').text = ancho
+        ls = ET.SubElement(pm, 'LineString')
+        ET.SubElement(ls, 'extrude').text = extrude
+        ET.SubElement(ls, 'tessellate').text = tesela
+        ET.SubElement(ls, 'altitudeMode').text = modoAltitud
+        ET.SubElement(ls, 'coordinates').text = listaCoordenadas
 
     def escribir(self, nombreArchivoKML):
         arbol = ET.ElementTree(self.raiz)
@@ -50,51 +47,44 @@ class Kml(object):
 
         raiz = arbol.getroot()
         ns = '{http://www.uniovi.es}'
-
-        # Colores KML (formato aabbggrr): Rojo, Verde, Azul y Amarillo
         ROJO, VERDE, AZUL, AMARILLO = 'ff0000ff', 'ff00ff00', 'ffff0000', 'ff00ffff'
 
-        ciudad_sal = raiz.find(f'{ns}ciudad_salida').text
-        ciudad_lle = raiz.find(f'{ns}ciudad_llegada').text
-        dist_total = float(raiz.find(f'{ns}longitud').text)
+        ciudad_sal = raiz.find(ns + 'ciudad_salida').text
+        ciudad_lle = raiz.find(ns + 'ciudad_llegada').text
+        dist_total = float(raiz.find(ns + 'longitud').text)
+        sal = raiz.find(ns + 'coordenadas_salida')
+        lle = raiz.find(ns + 'coordenadas_llegada')
 
-        sal = raiz.find(f'{ns}coordenadas_salida')
-        lle = raiz.find(f'{ns}coordenadas_llegada')
-
-        # Lista de puntos: (distancia, nombre, descripcion, lon, lat, alt, color)
         puntos = [
-            (0.0, f'Salida: {ciudad_sal}', 'Salida', sal.find(f'{ns}longitud').text, sal.find(f'{ns}latitud').text, sal.find(f'{ns}altitud').text, ROJO),
-            (dist_total, f'Meta: {ciudad_lle}', 'Meta', lle.find(f'{ns}longitud').text, lle.find(f'{ns}latitud').text, lle.find(f'{ns}altitud').text, ROJO)
+            (0.0, 'Salida: ' + ciudad_sal, 'Salida', sal.find(ns + 'longitud').text, sal.find(ns + 'latitud').text, ROJO),
+            (dist_total, 'Meta: ' + ciudad_lle, 'Meta', lle.find(ns + 'longitud').text, lle.find(ns + 'latitud').text, ROJO)
         ]
 
-        for p in raiz.findall(f'.//{ns}puertos/*'):
-            nom = p.find(f'{ns}nombre').text if p.find(f'{ns}nombre') is not None else 'Puerto'
-            puntos.append((float(p.find(f'.//{ns}distancia').text), nom, 'Puerto', p.find(f'.//{ns}longitud').text, p.find(f'.//{ns}latitud').text, p.find(f'.//{ns}altitud').text, VERDE))
+        for p in raiz.findall('.//' + ns + 'puerto'):
+            puntos.append((float(p.find(ns + 'distancia').text), p.find(ns + 'nombre').text, 'Puerto', p.find(ns + 'longitud').text, p.find(ns + 'latitud').text, VERDE))
 
-        for s in raiz.findall(f'.//{ns}sprints/*'):
-            nom = s.find(f'{ns}nombre').text if s.find(f'{ns}nombre') is not None else 'Sprint'
-            puntos.append((float(s.find(f'.//{ns}distancia').text), nom, 'Sprint', s.find(f'.//{ns}longitud').text, s.find(f'.//{ns}latitud').text, s.find(f'.//{ns}altitud').text, AZUL))
+        for s in raiz.findall('.//' + ns + 'sprint'):
+            puntos.append((float(s.find(ns + 'distancia').text), s.find(ns + 'nombre').text, 'Sprint', s.find(ns + 'longitud').text, s.find(ns + 'latitud').text, AZUL))
 
-        for a in raiz.findall(f'.//{ns}punto_anonimo'):
-            puntos.append((float(a.find(f'{ns}distancia').text), '', 'Punto anónimo', a.find(f'{ns}longitud').text, a.find(f'{ns}latitud').text, a.find(f'{ns}altitud').text, AMARILLO))
+        for a in raiz.findall('.//' + ns + 'punto_anonimo'):
+            nombre = a.find(ns + 'nombre')
+            nom = ''
+            if nombre is not None:
+                nom = nombre.text
+            puntos.append((float(a.find(ns + 'distancia').text), nom, 'Punto anónimo', a.find(ns + 'longitud').text, a.find(ns + 'latitud').text, AMARILLO))
 
-        puntos.sort(key=lambda x: x[0])
-
+        puntos.sort()
         coordenadas = []
-        for dist, nom, desc, lon, lat, alt, color in puntos:
-            self.addPlacemark(nom, desc, lon, lat, alt, 'relativeToGround', color)
-            coordenadas.append(f'{lon},{lat},{alt}')
+        for dist, nom, desc, lon, lat, color in puntos:
+            self.addPlacemark(nom, desc, lon, lat, '0.0', 'relativeToGround', color)
+            coordenadas.append('{},{},0.0'.format(lon, lat))
 
-        nombre_etapa = raiz.find(f'{ns}nombre').text
-        self.addLineString(nombre_etapa, '1', '1', '\n'.join(coordenadas), 'relativeToGround', '#ff0000ff', '5')
-
-    @classmethod
-    def main(cls):
-        kml = cls()
-        kml.procesar('etapaEsquema.xml')
-        kml.escribir('etapa.kml')
-        print('Creado el archivo: etapa.kml')
+        nombre_etapa = raiz.find(ns + 'nombre').text
+        self.addLineString(nombre_etapa, '0', '0', '\n'.join(coordenadas), 'relativeToGround', ROJO, '5')
 
 
 if __name__ == '__main__':
-    Kml.main()
+    kml = Kml()
+    kml.procesar('etapaEsquema.xml')
+    kml.escribir('etapa.kml')
+    print('Creado el archivo: etapa.kml')

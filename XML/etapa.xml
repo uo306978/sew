@@ -13,13 +13,8 @@
   <tipo_etapa tipo="contrarreloj-individual"/>
   <referencias>
     <referencia titulo="Mónaco: ciudad de salida y llegada">https://www.lavuelta.es/es/patrimonio/etapa-1/ciudad/monaco</referencia>
-    <referencia titulo="Gobierno del Principado de Mónaco; referencia del libro de ruta, p. 29">https://www.gouv.mc/</referencia>
-    <referencia titulo="Turismo de Mónaco; referencia del libro de ruta, p. 29">https://www.visitmonaco.com/</referencia>
-    <referencia titulo="Libro de ruta oficial, pp. 28-35">https://storage-aso.lequipe.fr/ASO/cycling_vue/libro-de-ruta-interactivo-lv26.pdf</referencia>
-    <referencia titulo="Clasificaciones oficiales tras la etapa 1">https://www.lavuelta.es/es/clasificaciones/etapa-1</referencia>
-    <referencia titulo="Resumen oficial y diferencia de nueve centésimas">https://www.lavuelta.es/es/noticias/2026/etapa-1/pogacar-da-el-primer-golpe-en-monaco-por-centesimas/51809</referencia>
-    <referencia titulo="GPX de los puntos del recorrido: Cronoescalada 197712">https://www.cronoescalada.com/tracks/view/197712</referencia>
-    <referencia titulo="Altitudes de los puntos: interpolación del perfil oficial, p. 32; distancias acumuladas del GPX">https://storage-aso.lequipe.fr/ASO/cycling_vue/libro-de-ruta-interactivo-lv26.pdf</referencia>
+    <referencia titulo="Gobierno del Principado de Mónaco">https://www.gouv.mc/</referencia>
+    <referencia titulo="Turismo de Mónaco">https://www.visitmonaco.com/</referencia>
   </referencias>
   <galeria_fotografias>
     <fotografia titulo="Casino de Montecarlo">../multimedia/monaco-casino.jpg</fotografia>
@@ -47,186 +42,186 @@
   </hitos>
   <puntos_anonimos>
     <punto_anonimo>
-      <longitud unidad="grados">7.425718</longitud>
-      <latitud unidad="grados">43.740544</latitud>
-      <altitud unidad="m">54</altitud>
-      <distancia unidad="km">0.220</distancia>
+      <longitud unidad="grados">7.42687</longitud>
+      <latitud unidad="grados">43.74165</latitud>
+      <altitud unidad="m">66</altitud>
+      <distancia unidad="km">0.286</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.426867</longitud>
-      <latitud unidad="grados">43.741652</latitud>
-      <altitud unidad="m">58</altitud>
-      <distancia unidad="km">0.385</distancia>
+      <longitud unidad="grados">7.43022</longitud>
+      <latitud unidad="grados">43.74633</latitud>
+      <altitud unidad="m">72</altitud>
+      <distancia unidad="km">0.878</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.428316</longitud>
-      <latitud unidad="grados">43.743209</latitud>
-      <altitud unidad="m">61</altitud>
-      <distancia unidad="km">0.599</distancia>
+      <longitud unidad="grados">7.42876</longitud>
+      <latitud unidad="grados">43.74617</latitud>
+      <altitud unidad="m">79</altitud>
+      <distancia unidad="km">1.007</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.430105</longitud>
-      <latitud unidad="grados">43.745932</latitud>
-      <altitud unidad="m">59</altitud>
-      <distancia unidad="km">0.940</distancia>
-    </punto_anonimo>
-    <punto_anonimo>
-      <longitud unidad="grados">7.43229</longitud>
-      <latitud unidad="grados">43.74796</latitud>
-      <altitud unidad="m">59</altitud>
+      <longitud unidad="grados">7.43075</longitud>
+      <latitud unidad="grados">43.74770</latitud>
+      <altitud unidad="m">78</altitud>
       <distancia unidad="km">1.249</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.430105</longitud>
-      <latitud unidad="grados">43.745932</latitud>
-      <altitud unidad="m">60</altitud>
-      <distancia unidad="km">1.558</distancia>
+      <longitud unidad="grados">7.43112</longitud>
+      <latitud unidad="grados">43.74701</latitud>
+      <altitud unidad="m">64</altitud>
+      <distancia unidad="km">1.341</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4278311680026</longitud>
-      <latitud unidad="grados">43.742319548689</latitud>
-      <altitud unidad="m">61</altitud>
-      <distancia unidad="km">2.005</distancia>
+      <longitud unidad="grados">7.43132</longitud>
+      <latitud unidad="grados">43.74822</latitud>
+      <altitud unidad="m">79</altitud>
+      <distancia unidad="km">1.486</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.426824</longitud>
-      <latitud unidad="grados">43.740875</latitud>
-      <altitud unidad="m">48</altitud>
-      <distancia unidad="km">2.206</distancia>
+      <longitud unidad="grados">7.43167</longitud>
+      <latitud unidad="grados">43.74716</latitud>
+      <altitud unidad="m">74</altitud>
+      <distancia unidad="km">1.630</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.427754</longitud>
-      <latitud unidad="grados">43.740167</latitud>
-      <altitud unidad="m">41</altitud>
-      <distancia unidad="km">2.318</distancia>
+      <longitud unidad="grados">7.42958</longitud>
+      <latitud unidad="grados">43.74559</latitud>
+      <altitud unidad="m">62</altitud>
+      <distancia unidad="km">1.874</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.428812</longitud>
-      <latitud unidad="grados">43.741112</latitud>
-      <altitud unidad="m">33</altitud>
-      <distancia unidad="km">2.455</distancia>
+      <longitud unidad="grados">7.42687</longitud>
+      <latitud unidad="grados">43.74165</latitud>
+      <altitud unidad="m">67</altitud>
+      <distancia unidad="km">2.368</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.429744</longitud>
-      <latitud unidad="grados">43.740286</latitud>
-      <altitud unidad="m">27</altitud>
-      <distancia unidad="km">2.597</distancia>
+      <longitud unidad="grados">7.42775</longitud>
+      <latitud unidad="grados">43.74017</latitud>
+      <altitud unidad="m">45</altitud>
+      <distancia unidad="km">2.559</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4305113027779</longitud>
-      <latitud unidad="grados">43.742953054109</latitud>
-      <altitud unidad="m">16</altitud>
-      <distancia unidad="km">2.948</distancia>
+      <longitud unidad="grados">7.42877</longitud>
+      <latitud unidad="grados">43.74111</latitud>
+      <altitud unidad="m">38</altitud>
+      <distancia unidad="km">2.692</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4323781625703</longitud>
-      <latitud unidad="grados">43.746122956575</latitud>
-      <altitud unidad="m">15</altitud>
-      <distancia unidad="km">3.332</distancia>
+      <longitud unidad="grados">7.42964</longitud>
+      <latitud unidad="grados">43.74021</latitud>
+      <altitud unidad="m">32</altitud>
+      <distancia unidad="km">2.819</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4347922649425</longitud>
-      <latitud unidad="grados">43.747719537533</latitud>
-      <altitud unidad="m">15</altitud>
-      <distancia unidad="km">3.596</distancia>
+      <longitud unidad="grados">7.43262</longitud>
+      <latitud unidad="grados">43.74628</latitud>
+      <altitud unidad="m">17</altitud>
+      <distancia unidad="km">3.560</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4330280279955</longitud>
-      <latitud unidad="grados">43.746473776606</latitud>
-      <altitud unidad="m">14</altitud>
+      <longitud unidad="grados">7.43485</longitud>
+      <latitud unidad="grados">43.74770</latitud>
+      <altitud unidad="m">21</altitud>
       <distancia unidad="km">3.801</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4304978698181</longitud>
-      <latitud unidad="grados">43.741665639345</latitud>
+      <longitud unidad="grados">7.43252</longitud>
+      <latitud unidad="grados">43.74609</latitud>
       <altitud unidad="m">14</altitud>
-      <distancia unidad="km">4.383</distancia>
+      <distancia unidad="km">4.062</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.426844</longitud>
-      <latitud unidad="grados">43.737419</latitud>
-      <altitud unidad="m">11</altitud>
-      <distancia unidad="km">4.990</distancia>
+      <longitud unidad="grados">7.42997</longitud>
+      <latitud unidad="grados">43.73925</latitud>
+      <altitud unidad="m">19</altitud>
+      <distancia unidad="km">4.858</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.423117</longitud>
-      <latitud unidad="grados">43.736987</latitud>
-      <altitud unidad="m">9</altitud>
-      <distancia unidad="km">5.293</distancia>
+      <longitud unidad="grados">7.42858</longitud>
+      <latitud unidad="grados">43.73803</latitud>
+      <altitud unidad="m">19</altitud>
+      <distancia unidad="km">5.034</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.421912</longitud>
-      <latitud unidad="grados">43.736364</latitud>
-      <altitud unidad="m">8</altitud>
-      <distancia unidad="km">5.427</distancia>
+      <longitud unidad="grados">7.42185</longitud>
+      <latitud unidad="grados">43.73614</latitud>
+      <altitud unidad="m">4</altitud>
+      <distancia unidad="km">5.632</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.422312</longitud>
-      <latitud unidad="grados">43.734697</latitud>
-      <altitud unidad="m">9</altitud>
-      <distancia unidad="km">5.626</distancia>
+      <longitud unidad="grados">7.42311</longitud>
+      <latitud unidad="grados">43.73292</latitud>
+      <altitud unidad="m">1</altitud>
+      <distancia unidad="km">6.013</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.422864</longitud>
-      <latitud unidad="grados">43.733092</latitud>
-      <altitud unidad="m">9</altitud>
-      <distancia unidad="km">5.817</distancia>
+      <longitud unidad="grados">7.42457</longitud>
+      <latitud unidad="grados">43.73232</latitud>
+      <altitud unidad="m">16.59</altitud>
+      <distancia unidad="km">6.166</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4180561629203</longitud>
-      <latitud unidad="grados">43.730848412022</latitud>
-      <altitud unidad="m">11</altitud>
-      <distancia unidad="km">6.600</distancia>
+      <longitud unidad="grados">7.42070</longitud>
+      <latitud unidad="grados">43.73167</latitud>
+      <altitud unidad="m">9.52</altitud>
+      <distancia unidad="km">6.486</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4185754543868</longitud>
-      <latitud unidad="grados">43.729026359253</latitud>
+      <longitud unidad="grados">7.41709</longitud>
+      <latitud unidad="grados">43.73007</latitud>
       <altitud unidad="m">7</altitud>
-      <distancia unidad="km">6.950</distancia>
+      <distancia unidad="km">6.830</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.4211709761505</longitud>
-      <latitud unidad="grados">43.728651313363</latitud>
+      <longitud unidad="grados">7.42044</longitud>
+      <latitud unidad="grados">43.72657</latitud>
+      <altitud unidad="m">9</altitud>
+      <distancia unidad="km">7.333</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.41807</longitud>
+      <latitud unidad="grados">43.72580</latitud>
       <altitud unidad="m">7</altitud>
-      <distancia unidad="km">7.204</distancia>
+      <distancia unidad="km">7.550</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.421212</longitud>
-      <latitud unidad="grados">43.726908</latitud>
-      <altitud unidad="m">8</altitud>
-      <distancia unidad="km">7.480</distancia>
+      <longitud unidad="grados">7.41400</longitud>
+      <latitud unidad="grados">43.72754</latitud>
+      <altitud unidad="m">18</altitud>
+      <distancia unidad="km">7.960</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.415781</longitud>
-      <latitud unidad="grados">43.726418</latitud>
-      <altitud unidad="m">11</altitud>
-      <distancia unidad="km">8.034</distancia>
+      <longitud unidad="grados">7.41516</longitud>
+      <latitud unidad="grados">43.72861</latitud>
+      <altitud unidad="m">22</altitud>
+      <distancia unidad="km">8.115</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.414064</longitud>
-      <latitud unidad="grados">43.727307</latitud>
-      <altitud unidad="m">12</altitud>
-      <distancia unidad="km">8.212</distancia>
-    </punto_anonimo>
-    <punto_anonimo>
-      <longitud unidad="grados">7.415354</longitud>
-      <latitud unidad="grados">43.728716</latitud>
-      <altitud unidad="m">13</altitud>
-      <distancia unidad="km">8.421</distancia>
-    </punto_anonimo>
-    <punto_anonimo>
-      <longitud unidad="grados">7.416814</longitud>
-      <latitud unidad="grados">43.729824</latitud>
+      <longitud unidad="grados">7.41791</longitud>
+      <latitud unidad="grados">43.72830</latitud>
       <altitud unidad="m">14</altitud>
-      <distancia unidad="km">8.599</distancia>
+      <distancia unidad="km">8.346</distancia>
     </punto_anonimo>
     <punto_anonimo>
-      <longitud unidad="grados">7.42171</longitud>
-      <latitud unidad="grados">43.733558</latitud>
-      <altitud unidad="m">12</altitud>
-      <distancia unidad="km">9.293</distancia>
+      <longitud unidad="grados">7.41677</longitud>
+      <latitud unidad="grados">43.72986</latitud>
+      <altitud unidad="m">10</altitud>
+      <distancia unidad="km">8.554</distancia>
     </punto_anonimo>
-  </puntos_anonimos>
+    <punto_anonimo>
+      <longitud unidad="grados">7.41788</longitud>
+      <latitud unidad="grados">43.73079</latitud>
+      <altitud unidad="m">5</altitud>
+      <distancia unidad="km">8.692</distancia>
+    </punto_anonimo>
+    <punto_anonimo>
+      <longitud unidad="grados">7.42205</longitud>
+      <latitud unidad="grados">43.73215</latitud>
+      <altitud unidad="m">28.23</altitud>
+      <distancia unidad="km">9.062</distancia>
+    </punto_anonimo>
+</puntos_anonimos>
   <clasificacion_etapa>
     <primero>
       <nombre>Tadej Pogačar</nombre>
