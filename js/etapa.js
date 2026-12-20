@@ -163,6 +163,7 @@ class Etapa {
     limpiarSelector() {
         $("label[for='archivoXML']").remove();
         $("#archivoXML").remove();
+        $("#descargaXML").remove();
     }
 }
 

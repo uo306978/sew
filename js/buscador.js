@@ -12,12 +12,19 @@ class Buscador {
                 this.buscar();
             }
         });
+
+        entrada.addEventListener("keyup", () => {
+            if (entrada.value === "") {
+                this.limpiar_busqueda();
+            }
+        });
     }
 
     buscar() {
         this.limpiar_busqueda();
 
         const resultados = [];
+        const marcas = [];
         const texto = document.querySelector("search input").value;
 
         if (texto !== "") {
@@ -48,13 +55,38 @@ class Buscador {
 
                     const marca = document.createElement('mark');
                     marca.textContent = parte;
+                    marca.setAttribute("id", "resultado-busqueda-" + (marcas.length + 1));
+
+                    marcas.push(marca);
+
                     return marca;
                 }));
             });
+
+            const navegacion = document.createElement("p");
+            navegacion.setAttribute("id", "resultadosBusqueda");
+            navegacion.textContent = "Resultados encontrados: " + marcas.length + ". ";
+
+            marcas.forEach((marca, indice) => {
+                const enlace = document.createElement("a");
+                enlace.setAttribute("href", "#resultado-busqueda-" + (indice + 1));
+                enlace.textContent = "Resultado " + (indice + 1);
+
+                navegacion.appendChild(enlace);
+                navegacion.appendChild(document.createTextNode(" "));
+            });
+
+            document.querySelector("search").appendChild(navegacion);
         }
     }
 
     limpiar_busqueda() {
+        const navegacion = document.querySelector("#resultadosBusqueda");
+
+        if (navegacion !== null) {
+            document.querySelector("search").removeChild(navegacion);
+        }
+
         const elementos = document.querySelectorAll("mark");
 
         elementos.forEach(elemento => {
