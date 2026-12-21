@@ -96,16 +96,19 @@ class Formulario {
     }
 
     calificar() {
-        const parrafo = document.createElement("p");
+        let parrafo = document.querySelector("main form + p");
+
+        if (parrafo === null) {
+            parrafo = document.createElement("p");
+
+            const formulario = document.querySelector("main form");
+            formulario.insertAdjacentElement("afterend", parrafo);
+        }
 
         parrafo.textContent = this.usuario +
             " has obtenido " + this.puntuacion +
             " puntos, la dureza que has asignado a la etapa es " +
             this.dureza + " y tu descripción " + this.descripcion;
-
-        const formulario = document.querySelector("main form");
-
-        formulario.insertAdjacentElement("afterend", parrafo);
     }
 }
 
