@@ -3,7 +3,7 @@ import xml.etree.ElementTree as ET
 
 class Svg(object):
     def __init__(self):
-        self.raiz = ET.Element('svg', xmlns="http://www.w3.org/2000/svg", version="2.0", width="1200", height="650")
+        self.raiz = ET.Element('svg', xmlns="http://www.w3.org/2000/svg", version="2.0")
 
     def addLine(self, x1, y1, x2, y2, stroke, strokeWidth):
         ET.SubElement(self.raiz, 'line', x1=str(x1), y1=str(y1), x2=str(x2), y2=str(y2), style='stroke:' + stroke + ';stroke-width:' + str(strokeWidth))
